@@ -5,6 +5,7 @@ sequence: 2
 permalink: /2026-2027/exercises/exercise-ii/
 title: 'Exercise II & Assignment II (Coding)'
 pdf: /2026-2027/exercises/IPML-Exercise-II.pdf
+solutions: /2026-2027/exercises/IPML-Exercise-II-solutions.pdf
 date: 2026-11-06T12:00:00+01:00
 scheduled: true
 hide_from_announcments: true
