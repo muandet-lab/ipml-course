@@ -7,6 +7,9 @@ scheduled: true
 location: "UHH: Seminar Room 1.8, HdI Bu. 56b"
 title: "Lecture 5: Belief Function Theory"
 tldr: "Belief function theory, which generalises both probability and possibility: belief and plausibility measures, Dempster's rule of combination, connections to imprecise probability, and applications in machine learning."
+links:
+  - url: /2026-2027/slides/lecture-05-belief-function.pdf
+    name: slides
 ---
 **Topics:**
 - Historical background and motivation
