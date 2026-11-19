@@ -10,6 +10,8 @@ tldr: "Belief function theory, which generalises both probability and possibilit
 links:
   - url: /2026-2027/slides/lecture-05-belief-function.pdf
     name: slides
+  - url: https://www.youtube.com/watch?v=MROc2KIkaKo
+    name: video
 ---
 **Topics:**
 - Historical background and motivation
