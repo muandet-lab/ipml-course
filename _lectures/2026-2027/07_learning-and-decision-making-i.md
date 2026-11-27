@@ -7,6 +7,9 @@ scheduled: true
 location: "UdS: CISPA C0, 0.05 Lecture Hall"
 title: "Lecture 7: Learning and Decision Making I"
 tldr: "Updating and decision making when probabilities are uncertain or incomplete: conditioning rules, decision criteria such as maximality, E-admissibility, Gamma-maximin and interval dominance, dynamic consistency, and robustness."
+links:
+  - url: /2026-2027/slides/lecture-07-learning-and-decision-making-I.pdf
+    name: slides
 ---
 **Topics:**
 - Updating and conditioning rules for imprecise probabilities
