@@ -7,6 +7,9 @@ scheduled: true
 location: "UdS: CISPA C0, 0.05 Lecture Hall"
 title: "Lecture 6: Credal Sets"
 tldr: "Convex sets of probability measures as a unifying framework: from Bayesianism to quasi- and infra-Bayesianism, representations of credal sets, their connections to other imprecise models, and learning and reasoning with them."
+links:
+  - url: /2026-2027/slides/lecture-06-credal-sets.pdf
+    name: slides
 ---
 **Topics:**
 - Motivation: decision-making under uncertainty
