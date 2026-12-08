@@ -7,6 +7,9 @@ scheduled: true
 location: "Online"
 title: "Lecture 8: Learning and Decision Making II"
 tldr: "Classification and regression under imprecision: credal predictors and set-valued predictions, learning objectives and risk, calibration and evaluation of imprecise predictions, and selective prediction and abstention."
+links:
+  - url: https://www.youtube.com/watch?v=4DhFb-r0jgg
+    name: video
 ---
 **Topics:**
 - Classification and regression under imprecision

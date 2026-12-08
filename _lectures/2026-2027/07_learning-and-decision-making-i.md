@@ -10,6 +10,8 @@ tldr: "Updating and decision making when probabilities are uncertain or incomple
 links:
   - url: /2026-2027/slides/lecture-07-learning-and-decision-making-I.pdf
     name: slides
+  - url: https://www.youtube.com/watch?v=xHA9yMoBHMo
+    name: video
 ---
 **Topics:**
 - Updating and conditioning rules for imprecise probabilities
