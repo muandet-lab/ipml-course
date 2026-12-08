@@ -10,6 +10,8 @@ tldr: "Convex sets of probability measures as a unifying framework: from Bayesia
 links:
   - url: /2026-2027/slides/lecture-06-credal-sets.pdf
     name: slides
+  - url: https://www.youtube.com/watch?v=z8H6O-XVH-0
+    name: video
 ---
 **Topics:**
 - Motivation: decision-making under uncertainty
