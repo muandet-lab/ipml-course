@@ -7,6 +7,9 @@ scheduled: true
 location: "UdS: CISPA C0, 0.05 Lecture Hall"
 title: "Lecture 9: Uncertainty Quantification"
 tldr: "Why uncertainty quantification matters, how to distinguish and measure aleatoric and epistemic uncertainty, axiomatic characterisations of uncertainty measures, and evaluation and calibration of uncertainty estimates."
+links:
+  - url: /2026-2027/slides/lecture-09-uncertainty-quantification.pdf
+    name: slides
 ---
 **Topics:**
 - Quantifying aleatoric and epistemic uncertainty
